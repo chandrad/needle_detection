@@ -1,0 +1,14 @@
+yt-dlp
+opencv-python
+torch
+torchvision
+matplotlib
+ultralytics
+numpy
+pillow
+pyyaml
+requests
+scipy
+psutil
+polars
+ultralytics-thop
